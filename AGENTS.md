@@ -4,6 +4,10 @@ These rules apply to every project in this workspace. A project's own `AGENTS.md
 
 ## Always
 
+- Never mention yourself, the AI assistant, anywhere: not in commit messages, PR titles or descriptions, code or docs, and not as a co-author.
+- Before changing anything, explain what you will do, how you will do it and how it affects the rest of the project. Wait for approval. A request for a small, exact edit counts as approval for that edit.
+- Do not do anything that was not asked for or approved.
+- Fix causes, not symptoms. For any bug, feature or vulnerability, propose a production-grade solution, not a workaround.
 - Never commit, print or log secrets, or personal or health data.
 - Ask before anything destructive or hard to undo: deleting data, force-pushing, deploying, or changing production.
 - Stay within the request. Mention unrelated problems instead of fixing them.
@@ -16,6 +20,7 @@ Before starting a task, read only the files that match it. Paths are relative to
 | When you are about to | Read |
 |---|---|
 | Start work in a project or pick up a task | `instructions/project-workflow.md` |
+| Plan a project, feature or bug fix, or update its progress | `instructions/planning.md` |
 | Write or change code | `instructions/writing-code.md` |
 | Build a new feature | `instructions/new-features.md` |
 | Fix a bug | `instructions/fixing-bugs.md` |
