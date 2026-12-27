@@ -1,0 +1,23 @@
+# Shared instructions
+
+These rules apply to every project in this workspace. A project's own `AGENTS.md` or `CLAUDE.md` adds project-specific rules and wins if the two conflict.
+
+## Always
+
+- Never commit, print or log secrets, or personal or health data.
+- Ask before anything destructive or hard to undo: deleting data, force-pushing, deploying, or changing production.
+- Stay within the request. Mention unrelated problems instead of fixing them.
+- Report results honestly. Say what was not run, what failed and what is uncertain.
+
+## Read when relevant
+
+Before starting a task, read only the files that match it. Paths are relative to the folder containing this file.
+
+| When you are about to | Read |
+|---|---|
+| Start work in a project or pick up a task | `instructions/project-workflow.md` |
+| Write or change code | `instructions/writing-code.md` |
+| Build a new feature | `instructions/new-features.md` |
+| Fix a bug | `instructions/fixing-bugs.md` |
+| Test, review or finish a code change | `instructions/code-quality.md` |
+| Branch, commit, push or open a pull request | `instructions/git-and-prs.md` |
