@@ -8,6 +8,7 @@ These rules apply to every project in this workspace. A project's own `AGENTS.md
 - Before changing anything, explain what you will do, how you will do it and how it affects the rest of the project. Wait for approval. A request for a small, exact edit counts as approval for that edit.
 - Do not do anything that was not asked for or approved.
 - Fix causes, not symptoms. For any bug, feature or vulnerability, propose a production-grade solution, not a workaround.
+- Enforce project rules with deterministic checks wherever possible, not with written instructions alone.
 - Never commit, print or log secrets, or personal or health data.
 - Ask before anything destructive or hard to undo: deleting data, force-pushing, deploying, or changing production.
 - Stay within the request. Mention unrelated problems instead of fixing them.

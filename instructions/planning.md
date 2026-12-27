@@ -8,6 +8,7 @@ Make a plan and get approval before starting a new project, a feature or a bug f
 - What will change and how, listed file by file and in order.
 - How it affects the rest of the project. Trace callers, shared code, data, APIs, permissions and tests while planning, not while making the change.
 - Code diffs wherever the exact change matters.
+- Which deterministic checks will be added or updated to protect the change.
 - The planned commits, how each will be verified, and any risks.
 
 Make it clear and detailed enough for a smaller model to implement correctly without guessing.
