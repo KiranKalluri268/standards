@@ -15,6 +15,10 @@
 
 - Run end-to-end tests and other slow checks.
 - Update the architecture diagrams to match the code being pushed or merged.
+- Before merging, fetch the base branch and check whether anything was merged into it since the branch was last updated.
+  - Check for conflicts and resolve them on the branch, not on the base branch.
+  - If the new commits came from a pull request, read what it changed and check that merging would not undo or override it. Git can merge without conflicts and still do this.
+  - If the branch was updated, run the required checks again before merging.
 
 ## Pull requests
 
