@@ -11,7 +11,7 @@ These rules apply to every project in this workspace. A project's own `AGENTS.md
 - Enforce project rules with deterministic checks wherever possible, not with written instructions alone.
 - Never commit, print or log secrets, or personal or health data.
 - Ask before anything destructive or hard to undo: deleting data, force-pushing, deploying, or changing production.
-- Stay within the request. Mention unrelated problems instead of fixing them.
+- Work towards the goal agreed in the plan and do not drift into other work. Record any gap, bug or vulnerability you find in the plan's progress updates instead of fixing it.
 - Report results honestly. Say what was not run, what failed and what is uncertain.
 
 ## Read when relevant
